@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cairo Tote Co. (Sample project)</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,Arial,sans-serif;color:#1f2937;background:#fff;line-height:1.5}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid #e5e7eb;position:sticky;top:0;background:#fff}
+.cart{background:#111827;color:#fff;border:0;padding:8px 16px;border-radius:999px;cursor:pointer}
+.hero{padding:56px 20px;text-align:center;background:#ecfdf5}.hero h1{font-size:clamp(1.8rem,5vw,2.8rem)}.hero p{margin-top:8px;color:#4b5563}
+.grid{max-width:1040px;margin:auto;padding:36px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.p{border:1px solid #e5e7eb;border-radius:14px;overflow:hidden}.img{height:170px}.p:nth-child(1) .img{background:#86efac}.p:nth-child(2) .img{background:#fcd34d}.p:nth-child(3) .img{background:#93c5fd}.p:nth-child(4) .img{background:#fca5a5}
+.p div.b{padding:14px}.price{font-weight:700;margin:4px 0 10px}.add{width:100%;padding:10px;border:1px solid #111827;background:#fff;border-radius:8px;cursor:pointer}
+footer{text-align:center;padding:28px;color:#6b7280;font-size:.9rem}
+</style></head><body><header><b>Cairo Tote Co.</b><button class="cart" id="c">Cart (0)</button></header>
+<section class="hero"><h1>Everyday tote bags, made to last</h1><p>Strong cotton. Simple designs. Free delivery over 500 EGP.</p></section>
+<main class="grid" id="g"></main><footer>Sample project: a demo store for a portfolio. Products, prices and the cart are not real.</footer>
+<script>
+const items=[["Classic Tote",249],["Market Tote",299],["Mini Tote",179],["Canvas Backpack",449]];let n=0;
+g.innerHTML=items.map(([t,p])=>`<article class="p"><div class="img"></div><div class="b"><h3>${t}</h3><div class="price">${p} EGP</div><button class="add" type="button">Add to cart</button></div></article>`).join("");
+g.onclick=e=>{if(e.target.classList.contains("add")){n++;c.textContent="Cart ("+n+")"}};
+</script></body></html>
