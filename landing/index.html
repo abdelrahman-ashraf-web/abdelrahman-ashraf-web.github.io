@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nile Coffee Roasters (Sample project)</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,Arial,sans-serif;color:#2b2118;background:#fbf6ef;line-height:1.6}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;flex-wrap:wrap;gap:10px}
+nav b{font-size:1.2rem}nav a{color:#2b2118;text-decoration:none;margin-left:18px}
+.hero{background:linear-gradient(135deg,#3b2a1c,#7a4b25);color:#fff;padding:80px 0}.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;max-width:640px}
+.hero p{margin:18px 0 28px;max-width:520px;opacity:.9}.btn{display:inline-block;background:#f2a54a;color:#2b2118;padding:13px 26px;border-radius:999px;font-weight:600;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:56px 0}.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 2px 10px #0001}
+h2{font-size:1.6rem;margin-bottom:8px}.band{background:#efe3d2;padding:48px 0;text-align:center}
+form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}input{padding:12px 16px;border:1px solid #c9b79f;border-radius:999px;min-width:240px}
+footer{padding:28px 0;text-align:center;font-size:.9rem;color:#6b5a48}
+</style></head><body>
+<div class="wrap"><nav><b>Nile Coffee Roasters</b><div><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#contact">Contact</a></div></nav></div>
+<header class="hero"><div class="wrap"><h1>Freshly roasted coffee, delivered to your door</h1><p>Small-batch beans roasted every week. Order online or drop by the shop.</p><a class="btn" href="#contact">Order your first bag</a></div></header>
+<main class="wrap"><section id="menu" class="grid">
+<div class="card"><h2>House Blend</h2><p>Smooth and balanced. Great for everyday cups.</p></div>
+<div class="card"><h2>Dark Roast</h2><p>Bold, rich and chocolatey. Made for espresso.</p></div>
+<div class="card"><h2>Cold Brew Pack</h2><p>Ready-to-steep bags for smooth iced coffee.</p></div></section></main>
+<section class="band" id="visit"><div class="wrap"><h2>Visit the shop</h2><p>Open daily, 8 AM to 10 PM. Free tasting every Friday.</p></div></section>
+<section class="band" id="contact" style="background:#fbf6ef"><div class="wrap"><h2>Get weekly offers</h2><form onsubmit="event.preventDefault();this.innerHTML='<p>Thanks! (demo form)</p>'"><input type="email" placeholder="Your email" required aria-label="Email"><button class="btn" style="border:0;cursor:pointer">Join</button></form></div></section>
+<footer>Sample project: a demo landing page made as a portfolio example. Not a real business.</footer></body></html>
